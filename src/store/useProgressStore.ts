@@ -879,10 +879,10 @@ export const ProgressProvider: React.FC<{
     ]
   );
 
-  return (
-    <ProgressContext.Provider value={value}>
-      {children}
-    </ProgressContext.Provider>
+  return React.createElement(
+    ProgressContext.Provider,
+    { value },
+    children
   );
 };
 

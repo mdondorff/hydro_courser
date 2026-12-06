@@ -1,0 +1,19 @@
+{
+  "name": "HydroQuest — Surface Hydrology",
+  "short_name": "HydroQuest",
+  "description": "Mobile-first interactive micro-lessons for Surface Hydrology (71630, Hebrew University of Jerusalem, Dr. Yair Mau).",
+  "theme_color": "#0E7490",
+  "background_color": "#F7F5EE",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --atlas-bg: #f7f5ee;
+    --atlas-surface: #ffffff;
+    --atlas-border: #e2dfd3;
+    --atlas-teal: #0e7490;
+    --atlas-aqua: #14b8a6;
+    --atlas-forest: #2f6f4e;
+    --atlas-ink: #1e293b;
+  }
+
+  html.dark {
+    color-scheme: dark;
+    --atlas-bg: #0f172a;
+    --atlas-surface: #1e293b;
+    --atlas-border: #334155;
+    --atlas-teal: #14b8a6;
+    --atlas-aqua: #2dd4bf;
+    --atlas-forest: #34d399;
+    --atlas-ink: #f1f5f9;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background-color: var(--atlas-bg);
+    color: var(--atlas-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  /* Subtle topographic contour paper texture */
+  .topo-surface {
+    background-image: radial-gradient(
+        circle at 15% 20%,
+        rgba(14, 116, 144, 0.05) 0,
+        transparent 45%
+      ),
+      radial-gradient(
+        circle at 85% 80%,
+        rgba(47, 111, 78, 0.05) 0,
+        transparent 45%
+      );
+  }
+
+  .dark .topo-surface {
+    background-image: radial-gradient(
+        circle at 15% 20%,
+        rgba(20, 184, 166, 0.07) 0,
+        transparent 45%
+      ),
+      radial-gradient(
+        circle at 85% 80%,
+        rgba(52, 211, 153, 0.06) 0,
+        transparent 45%
+      );
+  }
+
+  /* Tactile Duolingo-inspired buttons */
+  .btn-tactile-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#0E7490] px-5 py-3.5 font-bold text-white border-b-4 border-[#095266] transition-all duration-100 active:border-b-0 active:translate-y-1 hover:bg-[#0c6680] disabled:opacity-50 disabled:cursor-not-allowed dark:bg-teal-600 dark:border-teal-800 dark:hover:bg-teal-500;
+  }
+
+  .btn-tactile-forest {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2F6F4E] px-5 py-3.5 font-bold text-white border-b-4 border-[#1F4E36] transition-all duration-100 active:border-b-0 active:translate-y-1 hover:bg-[#275e42] disabled:opacity-50 disabled:cursor-not-allowed dark:bg-emerald-600 dark:border-emerald-800 dark:hover:bg-emerald-500;
+  }
+
+  .btn-tactile-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3.5 font-bold text-[#1E293B] border-2 border-[#E2DFD3] border-b-4 transition-all duration-100 active:border-b-2 active:translate-y-0.5 hover:bg-[#F7F5EE] disabled:opacity-50 disabled:cursor-not-allowed dark:bg-slate-800 dark:text-slate-100 dark:border-slate-700 dark:hover:bg-slate-700/80;
+  }
+
+  .atlas-card {
+    @apply rounded-2xl bg-white border border-[#E2DFD3] shadow-card-soft dark:bg-slate-900 dark:border-slate-800;
+  }
+}
+
+/* Mobile safe-area helpers */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@keyframes gentle-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+.animate-gentle-shake {
+  animation: gentle-shake 0.28s ease-in-out;
+}

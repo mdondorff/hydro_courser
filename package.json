@@ -9,7 +9,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "backup": "powershell -ExecutionPolicy Bypass -File ./scripts/backup-history.ps1"
+    "backup": "powershell -ExecutionPolicy Bypass -File ./scripts/backup-history.ps1",
+    "package:mobile": "node scripts/package-mobile.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.469.0",

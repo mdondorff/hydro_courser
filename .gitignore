@@ -1,9 +1,11 @@
 # Dependencies
 node_modules/
 
-# Production build
+# Production build & mobile release artifacts
 dist/
 dist-ssr/
+.standalone-tmp/
+releases/
 
 # Local git history & snapshot backups
 .local-backups/

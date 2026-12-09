@@ -21,7 +21,7 @@ This document is the binding governance for the HydroQuest project. Contributors
 
 When adding or merging any additional syllabus or source:
 
-1. **Provenance registry.** Record, for each source: source URL, access date, license status, and a confirmation of "original synthesis only". Keep it in `docs/PROVENANCE.md` (create it on first use).
+1. **Provenance registry.** Record, for each source: source URL, access date, license status, and a confirmation of "original synthesis only". Keep it in `PROVENANCE.md` at the repository root (not in `docs/`, which is the published site folder and is wiped on every Pages build).
 2. **Deduplicate topics.** Build a concept graph. Merge overlapping topics into one lesson sequence instead of duplicating lessons. Keep foundational prerequisites stepwise: a concept is taught before anything that depends on it.
 3. **Namespaced, globally unique IDs.** Module, lesson, step, and glossary IDs must be globally unique. Use a source or topic namespace for new material (e.g. `m7-l1-s1`, `g7-...`).
 4. **Normalized references.** `sourceUrl` values are plain `https://` URLs to the external page, rendered in the UI as "Further Reading".

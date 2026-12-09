@@ -846,13 +846,21 @@ export const modules4to6: CourseModule[] = [
           },
           {
             id: 'm5-cp-s4',
-            type: 'true-false',
+            type: 'mcq',
+            prompt:
+              'What does this 2-line Pandas snippet produce from a daily river discharge series df["Q"]?',
             diagramId: 'pandas-timeseries',
-            statement:
-              "In Pandas, df['Q'].rolling('7D').mean() returns the single highest hourly flood peak in the dataset.",
-            correct: false,
+            codeSnippet:
+              "df['Q_7d'] = df['Q'].rolling('7D').mean()\npeak_flow = df['Q'].max()",
+            options: [
+              'A 7-day moving average column (Q_7d) and the single highest flood peak (peak_flow)',
+              'Total annual rainfall and the average baseflow temperature',
+              'Only the single lowest discharge value of the year',
+              'Seven separate daily maximum flood peaks added together',
+            ],
+            correctIndex: 0,
             explanation:
-              "False! rolling('7D').mean() smooths the series into a 7-day moving average. To find the single highest peak, you use df['Q'].max().",
+              "rolling('7D').mean() smooths choppy storm spikes into a 7-day moving average, while .max() pulls out the single highest recorded flood peak.",
             conceptTag: 'Pandas Rolling vs. Max',
           },
           {
@@ -1259,7 +1267,7 @@ export const modules4to6: CourseModule[] = [
         order: 4,
         title: 'Grand Course Synthesis Checkpoint',
         subtitle: 'Mastery across all 6 modules: Water Cycle to Budyko',
-        estimatedMinutes: 4,
+        estimatedMinutes: 3,
         xpReward: 50,
         isCheckpoint: true,
         includesPython: true,

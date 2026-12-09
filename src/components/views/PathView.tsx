@@ -57,9 +57,15 @@ export const PathView: React.FC<PathViewProps> = ({ onStartLesson }) => {
   }, [recommendedLesson, sortedModules]);
 
   return (
-    <div className="min-h-screen bg-[#F7F5EE] pb-28 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+    <div
+      className="min-h-screen bg-[#F7F5EE] text-slate-800 dark:bg-slate-950 dark:text-slate-100"
+      style={{ paddingBottom: 'calc(7rem + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* Sticky Compact Top Bar */}
-      <header className="sticky top-0 z-30 border-b border-[#E2DFD3] bg-[#F7F5EE]/95 px-4 py-2.5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+      <header
+        className="sticky top-0 z-30 border-b border-[#E2DFD3] bg-[#F7F5EE]/95 px-4 pb-2.5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95"
+        style={{ paddingTop: 'max(0.625rem, env(safe-area-inset-top, 0px))' }}
+      >
         <div className="mx-auto flex max-w-md items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0E7490] text-white shadow-sm dark:bg-teal-500 dark:text-slate-950">
@@ -364,7 +370,7 @@ export const PathView: React.FC<PathViewProps> = ({ onStartLesson }) => {
                                     <button
                                       type="button"
                                       onClick={() => onStartLesson(lesson)}
-                                      className="inline-flex min-h-[38px] items-center gap-1 rounded-xl border border-[#D8D4C7] bg-white px-3 py-1.5 text-xs font-bold text-slate-700 transition hover:border-[#0E7490] hover:text-[#0E7490] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-teal-400"
+                                      className="inline-flex min-h-[44px] items-center gap-1 rounded-xl border border-[#D8D4C7] bg-white px-3.5 py-2 text-xs font-bold text-slate-700 transition hover:border-[#0E7490] hover:text-[#0E7490] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-teal-400"
                                     >
                                       Practice Again
                                     </button>

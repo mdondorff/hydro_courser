@@ -584,7 +584,7 @@ export const LessonRunner: React.FC<LessonRunnerProps> = ({
             href={step.sourceUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-bold text-[#0E7490] hover:underline dark:text-teal-400"
+            className="inline-flex min-h-[44px] items-center gap-1.5 text-xs font-bold text-[#0E7490] hover:underline dark:text-teal-400"
           >
             Further Reading (External Reference)
             <ExternalLink className="h-3.5 w-3.5" />
@@ -853,7 +853,13 @@ export const LessonRunner: React.FC<LessonRunnerProps> = ({
   // Solidify Interlude Phase
   if (phase === 'solidify-intro') {
     return (
-      <div className="fixed inset-0 z-50 flex flex-col bg-[#F7F5EE] text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <div
+        className="fixed inset-0 z-50 flex flex-col bg-[#F7F5EE] text-slate-900 dark:bg-slate-950 dark:text-slate-100"
+        style={{
+          paddingTop: 'env(safe-area-inset-top, 0px)',
+          paddingBottom: 'env(safe-area-inset-bottom, 0px)',
+        }}
+      >
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center px-6 text-center">
           <div className="mb-5 flex h-20 w-20 items-center justify-center rounded-3xl bg-amber-100 text-amber-600 shadow-sm dark:bg-amber-950/60 dark:text-amber-300">
             <RotateCcw className="h-10 w-10" strokeWidth={2.2} />
@@ -902,7 +908,10 @@ export const LessonRunner: React.FC<LessonRunnerProps> = ({
         : undefined;
 
     return (
-      <div className="fixed inset-0 z-50 overflow-y-auto bg-[#F7F5EE] text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <div
+        className="fixed inset-0 z-50 overflow-y-auto bg-[#F7F5EE] text-slate-900 dark:bg-slate-950 dark:text-slate-100"
+        style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}
+      >
         <div className="mx-auto flex min-h-full max-w-md flex-col justify-between px-5 py-8">
           <div className="space-y-5">
             <div className="flex flex-col items-center pt-4 text-center">
@@ -1032,7 +1041,10 @@ export const LessonRunner: React.FC<LessonRunnerProps> = ({
             )}
           </div>
 
-          <div className="mt-8 space-y-2.5 pb-4">
+          <div
+            className="mt-8 space-y-2.5"
+            style={{ paddingBottom: 'max(1rem, env(safe-area-inset-bottom, 0px))' }}
+          >
             {!isReview && !passed && (
               <button
                 type="button"
@@ -1075,7 +1087,10 @@ export const LessonRunner: React.FC<LessonRunnerProps> = ({
   return (
     <div className="fixed inset-0 z-50 flex flex-col bg-[#F7F5EE] text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       {/* Top Bar */}
-      <header className="shrink-0 border-b border-[#E2DFD3] bg-[#F7F5EE]/95 px-4 py-3 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+      <header
+        className="shrink-0 border-b border-[#E2DFD3] bg-[#F7F5EE]/95 px-4 pb-3 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95"
+        style={{ paddingTop: 'max(0.75rem, env(safe-area-inset-top, 0px))' }}
+      >
         <div className="mx-auto flex max-w-md items-center gap-3">
           <button
             type="button"

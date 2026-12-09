@@ -640,24 +640,24 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
       return (
         <g>
           {/* Ground & Soil */}
-          <rect x="20" y="148" width="320" height="36" rx="6" className="fill-[#D97706]/25 dark:fill-amber-900/35 stroke-[#B45309]/50 dark:stroke-amber-600/50" />
-          <line x1="20" y1="148" x2="340" y2="148" className="stroke-[#92400E] dark:stroke-amber-500" strokeWidth="2" />
+          <rect x="20" y="140" width="320" height="30" rx="6" className="fill-[#D97706]/25 dark:fill-amber-900/35 stroke-[#B45309]/50 dark:stroke-amber-600/50" />
+          <line x1="20" y1="140" x2="340" y2="140" className="stroke-[#92400E] dark:stroke-amber-500" strokeWidth="2" />
 
           {/* Tree in center */}
-          <rect x="172" y="96" width="16" height="54" rx="2" className="fill-[#78350F] dark:fill-amber-800" />
-          <circle cx="180" cy="82" r="32" className="fill-[#2F6F4E] dark:fill-emerald-600" />
-          <circle cx="156" cy="90" r="20" className="fill-[#3A845E] dark:fill-emerald-500" />
-          <circle cx="204" cy="90" r="20" className="fill-[#3A845E] dark:fill-emerald-500" />
-          {/* Roots */}
-          <g fill="none" className="stroke-[#78350F] dark:stroke-amber-600" strokeWidth="1.8" strokeLinecap="round">
-            <path d="M 176 150 Q 164 164 148 172" />
-            <path d="M 180 150 L 180 176" />
-            <path d="M 184 150 Q 196 164 212 172" />
+          <rect x="172" y="90" width="16" height="52" rx="2" className="fill-[#78350F] dark:fill-amber-800" />
+          <circle cx="180" cy="78" r="30" className="fill-[#2F6F4E] dark:fill-emerald-600" />
+          <circle cx="157" cy="86" r="19" className="fill-[#3A845E] dark:fill-emerald-500" />
+          <circle cx="203" cy="86" r="19" className="fill-[#3A845E] dark:fill-emerald-500" />
+          {/* Roots cleanly contained inside soil band */}
+          <g fill="none" className="stroke-[#78350F] dark:stroke-amber-500" strokeWidth="1.8" strokeLinecap="round">
+            <path d="M 176 142 Q 164 154 148 162" />
+            <path d="M 180 142 L 180 164" />
+            <path d="M 184 142 Q 196 154 212 162" />
           </g>
 
           {/* 1. Soil Evaporation (Left) */}
           <path
-            d="M 70 144 Q 63 128 70 112 Q 77 96 70 76"
+            d="M 70 136 Q 63 122 70 108 Q 77 94 70 76"
             fill="none"
             className="stroke-[#0E7490] dark:stroke-cyan-400"
             strokeWidth="2.4"
@@ -672,14 +672,14 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
 
           {/* 2. Transpiration (Center through plant) */}
           <path
-            d="M 180 136 L 180 96"
+            d="M 180 130 L 180 92"
             fill="none"
             className="stroke-cyan-200 dark:stroke-cyan-300"
             strokeWidth="2"
             strokeDasharray="3 2"
           />
           <path
-            d="M 180 50 Q 174 38 180 26"
+            d="M 180 48 Q 174 37 180 26"
             fill="none"
             className="stroke-[#0D9488] dark:stroke-teal-300"
             strokeWidth="3"
@@ -690,9 +690,9 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
           </text>
 
           {/* 3. Canopy Interception (Right) */}
-          <circle cx="222" cy="76" r="3" className="fill-[#2563EB] dark:fill-blue-400" />
+          <circle cx="220" cy="74" r="3" className="fill-[#2563EB] dark:fill-blue-400" />
           <path
-            d="M 232 76 Q 248 64 268 54"
+            d="M 230 74 Q 246 62 266 54"
             fill="none"
             className="stroke-[#2563EB] dark:stroke-blue-400"
             strokeWidth="2.4"
@@ -705,8 +705,8 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
             Wet leaves
           </text>
 
-          {/* Footer formula */}
-          <text x="180" y="170" textAnchor="middle" fontSize="11.5" fontWeight="700" className="fill-slate-800 dark:fill-slate-100">
+          {/* Footer formula cleanly below soil band */}
+          <text x="180" y="188" textAnchor="middle" fontSize="11.5" fontWeight="700" className="fill-slate-800 dark:fill-slate-100">
             Total ET = E + T + I  (T dominates vegetated basins)
           </text>
         </g>
@@ -1015,7 +1015,7 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
           {/* Hillslope */}
           <path d="M 196 92 L 338 134 L 338 172 L 196 172 Z" className="fill-amber-200/70 dark:fill-amber-900/40 stroke-[#92400E] dark:stroke-amber-500" strokeWidth="1.5" />
           {/* High water table reaching surface on lower slope */}
-          <path d="M 196 122 Q 252 118 282 118 L 338 134 L 338 172 L 196 172 Z" className="fill-[#0E7490]/55 dark:fill-cyan-600/55" />
+          <path d="M 196 122 Q 252 118 282 118 L 338 134 L 338 172 L 196 172 Z" className="fill-[#0E7490]/85 dark:fill-cyan-800/80" />
           {/* Gentle rain */}
           <g className="stroke-[#60A5FA] dark:stroke-sky-300" strokeWidth="1.6" strokeDasharray="3 3">
             <line x1="252" y1="56" x2="252" y2="104" />
@@ -1030,7 +1030,7 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
             strokeWidth="3.5"
             markerEnd={`url(#${uid}-arr-cyan)`}
           />
-          <text x="267" y="156" textAnchor="middle" fontSize="10.5" fontWeight="700" className="fill-white dark:fill-cyan-100">
+          <text x="267" y="156" textAnchor="middle" fontSize="10.5" fontWeight="700" className="fill-white dark:fill-cyan-50">
             Saturated Water Table
           </text>
         </g>
@@ -1255,16 +1255,16 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
 
           {/* Energy Limit (45 deg line from (56,156) to (152,60)) */}
           <line x1="56" y1="156" x2="152" y2="60" className="stroke-[#D97706] dark:stroke-amber-400" strokeWidth="2" strokeDasharray="5 4" />
-          <text x="72" y="84" fontSize="10.5" fontWeight="700" className="fill-[#B45309] dark:fill-amber-300">
+          <text x="64" y="42" fontSize="10.5" fontWeight="700" className="fill-[#B45309] dark:fill-amber-300">
             Energy Limit
           </text>
-          <text x="72" y="97" fontSize="10" className="fill-slate-500 dark:fill-slate-400">
+          <text x="64" y="55" fontSize="10" className="fill-slate-500 dark:fill-slate-400">
             (ET = PET)
           </text>
 
           {/* Water Limit (horizontal line y = 60 from x = 152 to 332) */}
           <line x1="152" y1="60" x2="332" y2="60" className="stroke-[#2563EB] dark:stroke-blue-400" strokeWidth="2" strokeDasharray="5 4" />
-          <text x="248" y="50" textAnchor="middle" fontSize="11" fontWeight="700" className="fill-[#2563EB] dark:fill-blue-400">
+          <text x="248" y="48" textAnchor="middle" fontSize="11" fontWeight="700" className="fill-[#2563EB] dark:fill-blue-400">
             Water Limit (ET = P)
           </text>
 
@@ -1281,9 +1281,9 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
             strokeLinecap="round"
           />
 
-          {/* Runoff Q/P vertical bracket at x = 186 */}
+          {/* Runoff Q/P vertical bracket at x = 194 */}
           <line x1="194" y1="62" x2="194" y2="73" className="stroke-[#0E7490] dark:stroke-cyan-300" strokeWidth="2.5" />
-          <text x="206" y="75" fontSize="10.5" fontWeight="700" className="fill-[#0E7490] dark:fill-cyan-300">
+          <text x="208" y="88" fontSize="10.5" fontWeight="700" className="fill-[#0E7490] dark:fill-cyan-300">
             Q/P = Runoff
           </text>
 
@@ -1459,42 +1459,42 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
           />
 
           {/* Pandas Transformation Pill */}
-          <line x1="180" y1="74" x2="180" y2="112" className="stroke-[#2F6F4E] dark:stroke-emerald-400" strokeWidth="2.4" markerEnd={`url(#${uid}-arr-green)`} />
-          <rect x="52" y="80" width="256" height="24" rx="12" className="fill-slate-900 dark:fill-slate-950 stroke-[#2F6F4E] dark:stroke-emerald-500" strokeWidth="1.4" />
-          <text x="180" y="96" textAnchor="middle" fontSize="11" fontWeight="700" fontFamily="monospace" className="fill-emerald-300">
-            df.resample(&apos;YE&apos;).sum() / .rolling(7).mean()
+          <line x1="180" y1="72" x2="180" y2="112" className="stroke-[#2F6F4E] dark:stroke-emerald-400" strokeWidth="2.4" markerEnd={`url(#${uid}-arr-green)`} />
+          <rect x="18" y="79" width="324" height="24" rx="12" className="fill-slate-900 dark:fill-slate-950 stroke-[#2F6F4E] dark:stroke-emerald-500" strokeWidth="1.4" />
+          <text x="180" y="94.5" textAnchor="middle" fontSize="10" fontWeight="700" fontFamily="monospace" className="fill-emerald-300">
+            df.resample(&apos;YE&apos;).sum()  |  .rolling(7).mean()
           </text>
 
           {/* Bottom Resampled / Smoothed Card */}
-          <rect x="18" y="116" width="324" height="68" rx="8" className="fill-white dark:fill-slate-800/80 stroke-[#D6D1C2] dark:stroke-slate-700" />
-          <text x="28" y="132" fontSize="10.5" fontWeight="700" className="fill-[#2F6F4E] dark:fill-emerald-300">
+          <rect x="18" y="116" width="324" height="74" rx="8" className="fill-white dark:fill-slate-800/80 stroke-[#D6D1C2] dark:stroke-slate-700" />
+          <text x="28" y="131" fontSize="10.5" fontWeight="700" className="fill-[#2F6F4E] dark:fill-emerald-300">
             Annual Totals &amp; Smooth Trend
           </text>
           {/* Annual summary bars */}
           {[
-            { x: 44, h: 32, yr: 'Y1' },
-            { x: 108, h: 42, yr: 'Y2' },
-            { x: 172, h: 24, yr: 'Y3' },
-            { x: 236, h: 38, yr: 'Y4' },
-            { x: 294, h: 30, yr: 'Y5' },
+            { x: 44, h: 26, yr: 'Y1' },
+            { x: 108, h: 34, yr: 'Y2' },
+            { x: 172, h: 20, yr: 'Y3' },
+            { x: 236, h: 31, yr: 'Y4' },
+            { x: 294, h: 24, yr: 'Y5' },
           ].map((b) => (
             <g key={b.yr}>
               <rect
                 x={b.x}
-                y={174 - b.h}
+                y={170 - b.h}
                 width="28"
                 height={b.h}
                 rx="3"
                 className="fill-[#2563EB]/75 dark:fill-blue-400/75"
               />
-              <text x={b.x + 14} y="182" textAnchor="middle" fontSize="9.5" fontWeight="700" className="fill-slate-600 dark:fill-slate-400">
+              <text x={b.x + 14} y="183" textAnchor="middle" fontSize="10" fontWeight="700" className="fill-slate-600 dark:fill-slate-400">
                 {b.yr}
               </text>
             </g>
           ))}
           {/* Smooth rolling line overlay */}
           <path
-            d="M 38 156 Q 112 134 184 152 T 320 144"
+            d="M 38 156 Q 112 138 184 154 T 320 146"
             fill="none"
             className="stroke-[#D97706] dark:stroke-amber-400"
             strokeWidth="2.5"
@@ -1507,24 +1507,24 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
       return (
         <g>
           {/* Left: Ranked Annual Maxima */}
-          <rect x="14" y="16" width="136" height="162" rx="8" className="fill-white dark:fill-slate-800/80 stroke-[#D6D1C2] dark:stroke-slate-700" />
-          <text x="82" y="34" textAnchor="middle" fontSize="11" fontWeight="800" className="fill-slate-800 dark:fill-slate-100">
+          <rect x="10" y="16" width="132" height="164" rx="8" className="fill-white dark:fill-slate-800/80 stroke-[#D6D1C2] dark:stroke-slate-700" />
+          <text x="76" y="34" textAnchor="middle" fontSize="11" fontWeight="800" className="fill-slate-800 dark:fill-slate-100">
             1. Sort Descending
           </text>
           {[
-            { rank: '#1', w: 96, val: 'Max', color: 'fill-[#DC2626] dark:fill-rose-400' },
-            { rank: '#2', w: 78, val: '', color: 'fill-[#2563EB] dark:fill-blue-400' },
-            { rank: '#3', w: 62, val: '', color: 'fill-[#0E7490] dark:fill-cyan-400' },
-            { rank: '#4', w: 48, val: '', color: 'fill-[#0D9488] dark:fill-teal-400' },
-            { rank: '#n', w: 30, val: 'Min', color: 'fill-slate-400 dark:fill-slate-500' },
+            { rank: '#1', w: 72, val: 'Max', color: 'fill-[#DC2626] dark:fill-rose-400' },
+            { rank: '#2', w: 58, val: '', color: 'fill-[#2563EB] dark:fill-blue-400' },
+            { rank: '#3', w: 46, val: '', color: 'fill-[#0E7490] dark:fill-cyan-400' },
+            { rank: '#4', w: 36, val: '', color: 'fill-[#0D9488] dark:fill-teal-400' },
+            { rank: '#n', w: 24, val: 'Min', color: 'fill-slate-400 dark:fill-slate-500' },
           ].map((row, idx) => (
-            <g key={row.rank} transform={`translate(24, ${46 + idx * 24})`}>
-              <text x="0" y="13" fontSize="11" fontWeight="700" className="fill-slate-700 dark:fill-slate-300">
+            <g key={row.rank} transform={`translate(18, ${46 + idx * 24})`}>
+              <text x="0" y="13" fontSize="10.5" fontWeight="700" className="fill-slate-700 dark:fill-slate-300">
                 {row.rank}
               </text>
-              <rect x="24" y="2" width={row.w} height="14" rx="3" className={row.color} />
+              <rect x="20" y="2" width={row.w} height="14" rx="3" className={row.color} />
               {row.val && (
-                <text x={28 + row.w} y="13" fontSize="9.5" fontWeight="700" className="fill-slate-600 dark:fill-slate-300">
+                <text x={24 + row.w} y="13" fontSize="9.5" fontWeight="700" className="fill-slate-600 dark:fill-slate-300">
                   {row.val}
                 </text>
               )}
@@ -1532,29 +1532,29 @@ function renderDiagramContent(diagramId: DiagramId, uid: string): React.ReactNod
           ))}
 
           {/* Arrow between panels */}
-          <line x1="154" y1="96" x2="184" y2="96" className="stroke-[#0E7490] dark:stroke-cyan-400" strokeWidth="2.5" markerEnd={`url(#${uid}-arr-cyan)`} />
-          <text x="169" y="84" textAnchor="middle" fontSize="10" fontWeight="700" className="fill-[#0E7490] dark:fill-cyan-300">
+          <line x1="147" y1="98" x2="191" y2="98" className="stroke-[#0E7490] dark:stroke-cyan-400" strokeWidth="2.4" markerEnd={`url(#${uid}-arr-cyan)`} />
+          <text x="170" y="85" textAnchor="middle" fontSize="9.5" fontWeight="700" className="fill-[#0E7490] dark:fill-cyan-300">
             T=(n+1)/r
           </text>
 
           {/* Right: Empirical Return Period Plot */}
-          <rect x="190" y="16" width="156" height="162" rx="8" className="fill-white dark:fill-slate-800/80 stroke-[#D6D1C2] dark:stroke-slate-700" />
-          <text x="268" y="34" textAnchor="middle" fontSize="11" fontWeight="800" className="fill-slate-800 dark:fill-slate-100">
+          <rect x="198" y="16" width="152" height="164" rx="8" className="fill-white dark:fill-slate-800/80 stroke-[#D6D1C2] dark:stroke-slate-700" />
+          <text x="274" y="34" textAnchor="middle" fontSize="11" fontWeight="800" className="fill-slate-800 dark:fill-slate-100">
             2. Plot vs Return T
           </text>
-          <line x1="212" y1="46" x2="212" y2="148" className="stroke-slate-500 dark:stroke-slate-400" strokeWidth="1.4" />
-          <line x1="212" y1="148" x2="334" y2="148" className="stroke-slate-500 dark:stroke-slate-400" strokeWidth="1.4" />
-          <path d="M 222 134 C 248 112 280 84 324 62" fill="none" className="stroke-[#0E7490] dark:stroke-cyan-400" strokeWidth="2" strokeDasharray="3 3" />
+          <line x1="218" y1="46" x2="218" y2="148" className="stroke-slate-500 dark:stroke-slate-400" strokeWidth="1.4" />
+          <line x1="218" y1="148" x2="338" y2="148" className="stroke-slate-500 dark:stroke-slate-400" strokeWidth="1.4" />
+          <path d="M 228 134 C 254 112 284 84 328 62" fill="none" className="stroke-[#0E7490] dark:stroke-cyan-400" strokeWidth="2" strokeDasharray="3 3" />
           {/* Plotted rank dots */}
-          <circle cx="226" cy="130" r="3.5" className="fill-slate-400 dark:fill-slate-400" />
-          <circle cx="246" cy="114" r="3.5" className="fill-[#0D9488] dark:fill-teal-400" />
-          <circle cx="270" cy="96" r="3.8" className="fill-[#0E7490] dark:fill-cyan-400" />
-          <circle cx="296" cy="78" r="4" className="fill-[#2563EB] dark:fill-blue-400" />
-          <circle cx="322" cy="62" r="5" className="fill-[#DC2626] dark:fill-rose-400" />
-          <text x="314" y="54" textAnchor="middle" fontSize="10.5" fontWeight="800" className="fill-[#DC2626] dark:fill-rose-300">
+          <circle cx="232" cy="130" r="3.5" className="fill-slate-400 dark:fill-slate-400" />
+          <circle cx="252" cy="114" r="3.5" className="fill-[#0D9488] dark:fill-teal-400" />
+          <circle cx="276" cy="96" r="3.8" className="fill-[#0E7490] dark:fill-cyan-400" />
+          <circle cx="300" cy="78" r="4" className="fill-[#2563EB] dark:fill-blue-400" />
+          <circle cx="326" cy="62" r="5" className="fill-[#DC2626] dark:fill-rose-400" />
+          <text x="342" y="53" textAnchor="end" fontSize="10.5" fontWeight="800" className="fill-[#DC2626] dark:fill-rose-300">
             #1 (Rarest)
           </text>
-          <text x="274" y="165" textAnchor="middle" fontSize="10.5" fontWeight="600" className="fill-slate-600 dark:fill-slate-400">
+          <text x="278" y="166" textAnchor="middle" fontSize="10.5" fontWeight="600" className="fill-slate-600 dark:fill-slate-400">
             Return Period T →
           </text>
         </g>

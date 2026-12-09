@@ -162,9 +162,15 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
     resolvedMistakeEntries.length > 0 || spacedReviewQuestions.length > 0;
 
   return (
-    <div className="min-h-screen bg-[#F7F5EE] pb-28 text-slate-800 dark:bg-slate-950 dark:text-slate-100">
+    <div
+      className="min-h-screen bg-[#F7F5EE] text-slate-800 dark:bg-slate-950 dark:text-slate-100"
+      style={{ paddingBottom: 'calc(7rem + env(safe-area-inset-bottom, 0px))' }}
+    >
       {/* Sticky Header */}
-      <header className="sticky top-0 z-30 border-b border-[#E2DFD3] bg-[#F7F5EE]/95 px-4 py-3.5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+      <header
+        className="sticky top-0 z-30 border-b border-[#E2DFD3] bg-[#F7F5EE]/95 px-4 pb-3.5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95"
+        style={{ paddingTop: 'max(0.875rem, env(safe-area-inset-top, 0px))' }}
+      >
         <div className="mx-auto flex max-w-md items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#0E7490] dark:text-teal-400">

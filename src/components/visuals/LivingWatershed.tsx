@@ -278,9 +278,9 @@ export const LivingWatershed: React.FC<LivingWatershedProps> = ({
             />
             <text
               x="210"
-              y="20"
+              y="19"
               textAnchor="middle"
-              fontSize="10"
+              fontSize="11.5"
               fontWeight="700"
               className="fill-[#0E7490] dark:fill-cyan-300"
             >
@@ -420,10 +420,10 @@ export const LivingWatershed: React.FC<LivingWatershedProps> = ({
             <text
               x="14"
               y="214"
-              fontSize="10"
+              fontSize="11.5"
               fontWeight="600"
               className="fill-cyan-50"
-              opacity="0.92"
+              opacity="0.95"
             >
               Water Table &amp; Aquifer
             </text>
@@ -477,21 +477,21 @@ export const LivingWatershed: React.FC<LivingWatershedProps> = ({
               strokeLinecap="round"
             />
             {/* Outlet Gauging Station badge */}
-            <g transform="translate(362, 140)">
+            <g transform="translate(360, 138)">
               <rect
                 x="0"
                 y="0"
-                width="44"
-                height="18"
+                width="48"
+                height="20"
                 rx="6"
                 className="fill-[#0E7490] dark:fill-cyan-500 stroke-white dark:stroke-slate-900"
                 strokeWidth="1.2"
               />
               <text
-                x="22"
-                y="12.5"
+                x="24"
+                y="14"
                 textAnchor="middle"
-                fontSize="10"
+                fontSize="11.5"
                 fontWeight="700"
                 className="fill-white dark:fill-slate-950"
               >

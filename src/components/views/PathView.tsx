@@ -103,7 +103,7 @@ export const PathView: React.FC<PathViewProps> = ({ onStartLesson }) => {
           <div className="flex items-center justify-between border-b border-[#EFECE2] px-4 py-3 dark:border-slate-800">
             <div>
               <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#0E7490] dark:text-teal-400">
-                Surface Hydrology · 71630
+                Surface Hydrology · Watershed Atlas
               </p>
               <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
                 Your Living Watershed

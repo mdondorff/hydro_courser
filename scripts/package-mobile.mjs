@@ -67,7 +67,7 @@ function buildStandaloneHtml({ jsCode, cssCode, iconSvg }) {
     <meta name="theme-color" content="#0E7490" />
     <meta
       name="description"
-      content="HydroQuest — Mobile-first interactive micro-lessons for Surface Hydrology (71630, Hebrew University of Jerusalem, Dr. Yair Mau)."
+      content="HydroQuest — an independent, unofficial, offline-first micro-learning companion for Surface Hydrology."
     />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -106,7 +106,7 @@ ${safeJs}
 
 function buildHowToGuide() {
   return `====================================================================
-  HydroQuest — Surface Hydrology (71630, Dr. Yair Mau, HUJI)
+  HydroQuest — Surface Hydrology study companion
   HOW TO OPEN & TEST ON YOUR PHONE
 ====================================================================
 
@@ -158,6 +158,13 @@ Before switching to a new zip/version (or if testing in file:// mode):
      Mistake Bank, and mastered lessons to a small .json file.
   3. In the updated version, open Profile -> "Import Backup (JSON)"
      to restore everything immediately.
+
+ABOUT
+HydroQuest is an independent, unofficial, offline-first study companion
+with original explanations, questions, and diagrams. Its topic order is
+inspired by public surface-hydrology syllabi; external "Further Reading"
+links are provided for reference only. It is not affiliated with or
+endorsed by any instructor or university.
 
 Enjoy exploring Surface Hydrology!
 `;

@@ -291,7 +291,7 @@ export const modules1to3: CourseModule[] = [
             id: 'm1-l3-s3',
             type: 'concept',
             title: 'Taming Daily Data with Pandas',
-            body: 'Real weather and river stations log thousands of daily rows. In Dr. Yair Mau’s course, **Python & Pandas** turn noisy daily series into clean monthly or yearly summaries in one line. The key intuition: **sums** accumulate depths (like total yearly rain), while **means** summarize typical rates or states.',
+            body: 'Real weather and river stations log thousands of daily rows. A common **Python & Pandas** pattern turns noisy daily series into clean monthly or yearly summaries in one line. The key intuition: **sums** accumulate depths (like total yearly rain), while **means** summarize typical rates or states.',
             takeaway:
               'Use .sum() to total rainfall depths over a month or year; use .mean() for average daily rates or temperatures.',
             diagramId: 'pandas-timeseries',

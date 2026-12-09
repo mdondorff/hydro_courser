@@ -2,7 +2,7 @@
   "name": "surface-hydrology-pwa",
   "private": true,
   "version": "1.0.0",
-  "description": "Mobile-first micro-learning PWA for Surface Hydrology (71630, Hebrew University of Jerusalem, Dr. Yair Mau)",
+  "description": "Independent, offline-first micro-learning PWA for Surface Hydrology: bite-sized lessons, quizzes, and diagrams.",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -184,19 +184,22 @@ export const FieldGuideView: React.FC = () => {
       </header>
 
       <main className="mx-auto max-w-md space-y-4 px-4 pt-4">
-        {/* Course Attribution Banner */}
+        {/* Independent Study Companion & Non-Affiliation Notice */}
         <section className="rounded-2xl border border-[#E2DFD3] bg-gradient-to-br from-white via-[#FAF9F5] to-teal-50/60 p-4 shadow-sm dark:border-slate-800 dark:from-slate-900 dark:via-slate-900 dark:to-teal-950/40">
           <div className="flex items-start justify-between gap-3">
-            <div className="space-y-1">
+            <div className="space-y-1.5">
               <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#2F6F4E] dark:text-emerald-400">
                 <Sparkles className="h-3.5 w-3.5" />
-                Open Course Companion
+                Independent Study Companion
               </div>
               <h2 className="text-sm font-bold text-slate-900 dark:text-white">
-                Dr. Yair Mau — Surface Hydrology (71630)
+                Original Content &amp; External References
               </h2>
               <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-                Hebrew University of Jerusalem. Built as an intuition-first mobile companion to the open course notes, Jupyter notebooks, and problem sets.
+                HydroQuest is an independent, unofficial study companion with original explanations, questions, and diagrams. Its topic sequence is inspired by public university surface-hydrology syllabi (such as Dr. Yair Mau&apos;s public Surface Hydrology course page), with external &ldquo;Further Reading&rdquo; links provided for reference.
+              </p>
+              <p className="text-[11px] font-semibold leading-relaxed text-slate-500 dark:text-slate-400">
+                Not affiliated with or endorsed by Dr. Yair Mau or the Hebrew University of Jerusalem.
               </p>
             </div>
           </div>
@@ -206,7 +209,7 @@ export const FieldGuideView: React.FC = () => {
             rel="noopener noreferrer"
             className="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-xl border border-[#0E7490]/25 bg-[#0E7490]/10 px-3 py-1.5 text-xs font-bold text-[#0E7490] transition hover:bg-[#0E7490]/15 dark:border-teal-400/30 dark:bg-teal-500/15 dark:text-teal-300 dark:hover:bg-teal-500/25"
           >
-            Visit Official Course Site
+            Further Reading: Surface Hydrology Reference
             <ExternalLink className="h-3.5 w-3.5" />
           </a>
         </section>
@@ -310,18 +313,20 @@ export const FieldGuideView: React.FC = () => {
                         </div>
                       )}
 
-                      {/* Source Link */}
-                      <div className="flex items-center justify-between pt-1">
-                        <a
-                          href={entry.sourceUrl || 'https://yairmau.com/surface-hydrology/'}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-bold text-[#0E7490] hover:underline dark:text-teal-400"
-                        >
-                          Read more in Dr. Yair Mau&apos;s notes
-                          <ExternalLink className="h-3.5 w-3.5" />
-                        </a>
-                      </div>
+                      {/* External Reference Link */}
+                      {entry.sourceUrl && (
+                        <div className="flex items-center justify-between pt-1">
+                          <a
+                            href={entry.sourceUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-bold text-[#0E7490] hover:underline dark:text-teal-400"
+                          >
+                            Further Reading (External Reference)
+                            <ExternalLink className="h-3.5 w-3.5" />
+                          </a>
+                        </div>
+                      )}
                     </div>
                   )}
                 </article>

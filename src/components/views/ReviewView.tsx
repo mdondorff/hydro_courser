@@ -119,7 +119,7 @@ export const ReviewView: React.FC<ReviewViewProps> = ({
     subtitle,
     estimatedMinutes: 2,
     xpReward: Math.max(15, steps.length * 5),
-    sourceUrl: 'https://yairmau.com/surface-hydrology/',
+    sourceUrl: '',
     steps,
   });
 

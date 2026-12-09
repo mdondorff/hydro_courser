@@ -13,7 +13,7 @@ export default defineConfig({
         name: 'HydroQuest — Surface Hydrology',
         short_name: 'HydroQuest',
         description:
-          'Interactive mobile-first micro-lessons for Surface Hydrology (71630, Hebrew University of Jerusalem, Dr. Yair Mau).',
+          'Independent, offline-first micro-learning PWA for Surface Hydrology: bite-sized lessons, quizzes, and diagrams.',
         theme_color: '#0E7490',
         background_color: '#F7F5EE',
         display: 'standalone',

@@ -586,7 +586,7 @@ export const LessonRunner: React.FC<LessonRunnerProps> = ({
             rel="noopener noreferrer"
             className="inline-flex min-h-[36px] items-center gap-1.5 text-xs font-bold text-[#0E7490] hover:underline dark:text-teal-400"
           >
-            Dive Deeper (Dr. Yair Mau)
+            Further Reading (External Reference)
             <ExternalLink className="h-3.5 w-3.5" />
           </a>
         </div>

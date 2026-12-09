@@ -433,6 +433,11 @@ export const ProfileView: React.FC = () => {
             )}
           </div>
         </section>
+
+        {/* Independent Study Companion Footer */}
+        <p className="px-2 pb-2 text-center text-[11px] leading-relaxed text-slate-500 dark:text-slate-400">
+          HydroQuest is an independent, unofficial study companion with original explanations, questions, and diagrams. Not affiliated with or endorsed by any university or instructor.
+        </p>
       </main>
     </div>
   );

@@ -616,7 +616,7 @@ export const modules4to6: CourseModule[] = [
             id: 'm5-l2-s4',
             type: 'concept',
             title: 'Reading Flood Peaks & Trends in Pandas',
-            body: 'In Dr. Mau’s course, hydrologists explore years of stream gauge records in Python with Pandas. A rolling average smooths noisy storm spikes to expose slow seasonal flow, while .max() and .idxmax() pinpoint the single biggest flood crest and the exact day it struck.',
+            body: 'Hydrologists often explore years of stream gauge records in Python with Pandas. A rolling average smooths noisy storm spikes to expose slow seasonal flow, while .max() and .idxmax() pinpoint the single biggest flood crest and the exact day it struck.',
             takeaway:
               'Use .rolling(...).mean() to see smooth seasonal trends, and .max() / .idxmax() to locate extreme flood peaks.',
             diagramId: 'pandas-timeseries',

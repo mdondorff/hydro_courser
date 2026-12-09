@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HydroQuest Surface Hydrology icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E7490" />
+      <stop offset="100%" stop-color="#2F6F4E" />
+    </linearGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F7FA" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- Topographic contour arcs -->
+  <path d="M56 368 Q160 280 256 336 T456 312" fill="none" stroke="#F7F5EE" stroke-opacity="0.24" stroke-width="10" stroke-linecap="round" />
+  <path d="M44 416 Q170 338 272 384 T468 364" fill="none" stroke="#F7F5EE" stroke-opacity="0.18" stroke-width="8" stroke-linecap="round" />
+  <!-- Stylized mountain ridge -->
+  <path d="M84 352 L192 214 L268 292 L344 196 L430 352 Z" fill="#F7F5EE" fill-opacity="0.16" />
+  <!-- Central water droplet with river meander -->
+  <path
+    d="M256 88 C256 88 154 206 154 290 C154 348 200 396 256 396 C312 396 358 348 358 290 C358 206 256 88 256 88 Z"
+    fill="url(#drop)"
+    stroke="#F7F5EE"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+  <!-- River contour wave inside droplet -->
+  <path
+    d="M196 304 C218 282 240 320 264 298 C286 278 302 292 318 284"
+    fill="none"
+    stroke="#0E7490"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <path
+    d="M210 342 C230 326 250 354 274 336 C288 326 298 332 308 328"
+    fill="none"
+    stroke="#0E7490"
+    stroke-opacity="0.65"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+</svg>

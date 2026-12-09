@@ -24,8 +24,24 @@ npm.cmd run dev            # dev server
 npm.cmd run typecheck      # TypeScript check
 npm.cmd run build          # production PWA in dist/
 npm.cmd run package:mobile # releases/: standalone HTML + zips
+npm.cmd run build:pages    # GitHub Pages build into docs/
 npm.cmd run backup         # .local-backups/: git bundle + snapshot
 ```
+
+## GitHub Pages
+
+Live site: **https://mdondorff.github.io/hydro_courser/** (served from branch `main`, folder `/docs`).
+
+To publish an update:
+
+```powershell
+npm.cmd run build:pages    # typecheck + vite build into docs/ (+ docs/.nojekyll)
+git add -A
+git commit -m "pages: update site"
+git push
+```
+
+`docs/` is committed on purpose. The build uses relative URLs (`base: './'`), and the script fails if any root-absolute URL would break under the `/hydro_courser/` subpath.
 
 `package:mobile` writes to `releases/` (gitignored):
 

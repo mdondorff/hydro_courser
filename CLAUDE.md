@@ -40,8 +40,11 @@ npm.cmd run dev            # local dev server
 npm.cmd run typecheck      # tsc --noEmit
 npm.cmd run build          # tsc + vite build + PWA (dist/)
 npm.cmd run package:mobile # releases/*.zip + HydroQuest-Standalone.html
+npm.cmd run build:pages    # GitHub Pages build into docs/ (commit docs/ afterwards)
 npm.cmd run backup         # .local-backups/ git bundle + HEAD zip + history log
 ```
+
+**GitHub Pages:** the live site is https://mdondorff.github.io/hydro_courser/ (branch `main`, folder `/docs`). After any user-visible change, run `npm.cmd run build:pages` and commit `docs/` together with the source change. `docs/` must stay tracked (not gitignored) and must contain no root-absolute URLs (`/assets/...`, `/sw.js`). The script enforces this.
 
 `npm.cmd install` may need network access. Only one agent should run `git` write commands at a time.
 
@@ -52,4 +55,5 @@ npm.cmd run backup         # .local-backups/ git bundle + HEAD zip + history log
 - [ ] `npm.cmd run package:mobile` succeeds. `releases/HydroQuest-Standalone.html` has no `type="module"`, no external `src`/`href`, and no `import.meta`.
 - [ ] Zips use forward-slash entry names, and files extracted from them are byte-identical to `dist/`.
 - [ ] Data checks: 4 lessons per module, unique IDs, valid `correctIndex`, and every used `diagramId` rendered.
+- [ ] `npm.cmd run build:pages` succeeds and `docs/` has `.nojekyll`, `index.html`, `sw.js`, `manifest.webmanifest` with only relative URLs.
 - [ ] Commit iteratively (`iter-N: ...`), tag the commit, then run `npm.cmd run backup`.

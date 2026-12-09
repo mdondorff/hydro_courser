@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0E7490" />
+    <meta
+      name="description"
+      content="HydroQuest — an independent, unofficial, offline-first micro-learning companion for Surface Hydrology."
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="HydroQuest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>HydroQuest — Surface Hydrology</title>
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('hydrology_pwa_v1');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.darkMode === true) {
+              document.documentElement.classList.add('dark');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DmFPbMj4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D-b4dZHj.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body class="bg-[#F7F5EE] text-[#1E293B] dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-teal-200 selection:text-slate-900">
+    <div id="root"></div>
+  </body>
+</html>

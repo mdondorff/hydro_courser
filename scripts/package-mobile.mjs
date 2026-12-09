@@ -160,11 +160,8 @@ Before switching to a new zip/version (or if testing in file:// mode):
      to restore everything immediately.
 
 ABOUT
-HydroQuest is an independent, unofficial, offline-first study companion
-with original explanations, questions, and diagrams. Its topic order is
-inspired by public surface-hydrology syllabi; external "Further Reading"
-links are provided for reference only. It is not affiliated with or
-endorsed by any instructor or university.
+All lessons, questions, and diagrams in HydroQuest are original. External
+"Further Reading" links are provided for reference.
 
 Enjoy exploring Surface Hydrology!
 `;
